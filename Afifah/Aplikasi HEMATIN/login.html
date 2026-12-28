@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk Akun-HEMATIN</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+    <main class="auth-wrapper">
+        <section class="auth-card">
+            <div class="brand-header">
+                <div class="brand-badge">HEMATIN</div>
+                <h1>Login</h1>
+                <p class="subtitle">Masuk untuk melanjutkan kelola keuangan</p>
+            </div>
+            <div id="alertBox" class="alert" role="alert" hidden></div>
+            <form id="loginForm" novalidate>
+                <div class="form-group">
+                    <label for="username">Username atau Gmail</label>
+                    <input type="text" id="identifier" name="identifier" placeholder="Masukkan username atau email"
+                        autocomplete="username" required />
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Masukkan password"
+                        autocomplete="current-password" required />
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Masuk</button>
+            </form>
+            <p class="auth-footer">
+                Belum punya akun? <a href="register.html">Daftar di sini</a>
+            </p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+[hidden] {
+    display: none !important;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #f3f0ff 0%, #eaf2ff 100%);
+    color: #262344;
+    min-height: 100vh;
+    display: flex;
+    padding: 24px 16px;
+}
+
+.auth-wrapper {
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-card {
+    background: #ffffff;
+    border: 1px solid #e7e4fa;
+    border-radius: 20px;
+    padding: 32px 28px;
+    box-shadow: 0 12px 32px rgba(99, 85, 216, 0.1);
+}
+
+.account-wrapper {
+    max-width: 500px;
+}
+
+.account-header {
+    margin-bottom: 16px;
+}
+
+.brand-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.brand-badge {
+    display: inline-block;
+    background: #eeeaff;
+    color: #5b4bc4;
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 15px;
+    letter-spacing: 0.3px;
+}
+
+.profile-hero {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.avatar-circle {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6355d8 0%, #8f84f2 100%);
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 0.5px;
+    box-shadow: 0 6px 16px rgba(99, 85, 216, 0.25);
+}
+
+.profile-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #262344;
+}
+
+.profile-username {
+    font-size: 0.88rem;
+    color: #6b6887;
+    margin-top: 2px;
+}
+
+.account-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    background: #f3f0ff;
+    padding: 5px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    border: none;
+    background: transparent;
+    color: #5d587c;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 9px 6px;
+    border-radius: 9px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.tab-btn:hover {
+    color: #5b4bc4;
+}
+
+.tab-btn.active {
+    background: #ffffff;
+    color: #5b4bc4;
+    box-shadow: 0 2px 8px rgba(99, 85, 216, 0.14);
+}
+
+.info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    background: #faf9ff;
+    border: 1px solid #e7e4fa;
+    border-radius: 12px;
+}
+
+.info-label {
+    font-size: 0.84rem;
+    color: #6b6887;
+    font-weight: 500;
+    flex-shrink: 0;
+}
+
+.info-value {
+    font-size: 0.9rem;
+    color: #262344;
+    font-weight: 600;
+    text-align: right;
+    word-break: break-word;
+}
+
+.account-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #edeafb;
+}
+
+.btn-secondary {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 11px;
+    background: #f0edff;
+    color: #5b4bc4;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 12px;
+    transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+    background: #e5e0ff;
+}
+
+.btn-danger {
+    width: 100%;
+    padding: 11px;
+    background: #fff2f4;
+    color: #b42336;
+    font-size: 0.92rem;
+    font-weight: 600;
+    border: 1.5px solid #f7ccd2;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-danger:hover {
+    background: #ffe3e7;
+    border-color: #efaeb8;
+}
+
+@media (max-width: 480px) {
+    .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .info-value {
+        text-align: left;
+    }
+}

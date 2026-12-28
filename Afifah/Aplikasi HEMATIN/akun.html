@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Akun-HEMATIN</title>
+    <link rel="stylesheet" href="akun.css">
+</head>
+
+<body>
+    <main class="auth-wrapper account-wrapper">
+        <section class="auth-card" id="accountPage">
+            <div class="brand-header account-header">
+                <div class="brand-badge">HEMATIN</div>
+                <h1>Menu Akun dan Pengaturan</h1>
+            </div>
+            <div class="profile-hero">
+                <div class="avatar-circle" id="avatarInitials" aria-hidden="true">HM</div>
+                <h2 class="profile-name" id="displayNama">-</h2>
+                <p class="profile-username" id="displayUsername">@-</p>
+            </div>
+
+            <div id="alertBox" class="alert" role="alert" hidden></div>
+
+            <div class="account-tabs" role="tablist" aria-label="Menu Pengaturan Akun">
+                <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="profilPanel">
+                    Profil
+                </button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="editPanel">
+                    Edit Profil
+                </button>
+                <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="passwordPanel">
+                    Password
+                </button>
+            </div>
+            <div id="profilPanel" class="tab-panel" role="tabpanel">
+                <dl class="info-list">
+                    <div class="info-row">
+                        <dt class="info-label">Nama Lengkap</dt>
+                        <dd class="info-value" id="infoNama">-</dd>
+                    </div>
+                    <div class="info-row">
+                        <dt class="info-label">Username</dt>
+                        <dd class="info-value" id="infoUsername">-</dd>
+                    </div>
+                    <div class="info-row">
+                        <dt class="info-label">Gmail / Email</dt>
+                        <dd class="info-value" id="infoEmail">-</dd>
+                    </div>
+                    <div class="info-row">
+                        <dt class="info-label">No HP</dt>
+                        <dd class="info-value" id="infoNoHp">-</dd>
+                    </div>
+                    <div class="info-row">
+                        <dt class="info-label">Bergabung Sejak</dt>
+                        <dd class="info-value" id="infoCreatedAt">-</dd>
+                    </div>
+                </dl>
+            </div>
+            <div id="editPanel" class="tab-panel" role="tabpanel" hidden>
+                <form id="editProfileForm" novalidate>
+                    <div class="form-group">
+                        <label for="editUsername">Username</label>
+                        <input type="text" id="editUsername" name="username" placeholder="Masukkan username" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editNamaLengkap">Nama Lengkap</label>
+                        <input type="text" id="editNamaLengkap" name="namaLengkap" placeholder="Masukkan nama lengkap"
+                            required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editEmail">Gmail / Email</label>
+                        <input type="email" id="editEmail" name="email" placeholder="contoh@gmail.com" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editNoHp">No HP</label>
+                        <input type="tel" id="editNoHp" name="noHp" placeholder="Contoh: 081234567890" inputmode="tel"
+                            required />
+                    </div>
+
+                    <button type="submit" class="btn-primary">Simpan Perubahan</button>
+                </form>
+            </div>
+            <div id="passwordPanel" class="tab-panel" role="tabpanel" hidden>
+                <form id="changePasswordForm" novalidate>
+                    <div class="form-group">
+                        <label for="oldPassword">Password Lama</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="oldPassword" name="oldPassword"
+                                placeholder="Masukkan password lama" autocomplete="current-password" required />
+                            <button type="button" class="toggle-password" data-target="oldPassword"
+                                aria-label="Tampilkan atau sembunyikan password lama">
+                                Lihat
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="newPassword">Password Baru</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="newPassword" name="newPassword" placeholder="Minimal 6 karakter"
+                                minlength="6" autocomplete="new-password" required />
+                            <button type="button" class="toggle-password" data-target="newPassword"
+                                aria-label="Tampilkan atau sembunyikan password baru">
+                                Lihat
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirmPassword">Konfirmasi Password Baru</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="confirmPassword" name="confirmPassword"
+                                placeholder="Ulangi password baru" minlength="6" autocomplete="new-password" required />
+                            <button type="button" class="toggle-password" data-target="confirmPassword"
+                                aria-label="Tampilkan atau sembunyikan konfirmasi password">
+                                Lihat
+                            </button>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primary">Perbarui Password</button>
+                </form>
+            </div>
+
+            <div class="account-actions">
+                <button type="button" id="logoutBtn" class="btn-danger">Logout</button>
+            </div>
